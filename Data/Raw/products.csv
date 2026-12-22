@@ -1,0 +1,21 @@
+product_id,product_name,category,unit_cost_inr,list_price_inr
+P001,Wireless Earbuds,Electronics,950,1899
+P002,Smartwatch Pro,Electronics,1800,3299
+P003,Bluetooth Speaker,Electronics,750,1499
+P004,USB-C Fast Charger,Electronics,280,699
+P005,Power Bank 20000mAh,Electronics,820,1599
+P006,Cotton Oversized T-Shirt,Fashion,260,699
+P007,Slim Fit Denim Jeans,Fashion,650,1499
+P008,Running Sneakers,Fashion,900,1999
+P009,Formal Linen Shirt,Fashion,520,1299
+P010,Winter Fleece Hoodie,Fashion,680,1599
+P011,Non-Stick Cookware Set,Home & Kitchen,1100,2299
+P012,Electric Kettle 1.5L,Home & Kitchen,480,999
+P013,Mixer Grinder 750W,Home & Kitchen,1650,2999
+P014,Memory Foam Pillow,Home & Kitchen,350,899
+P015,LED Desk Lamp,Home & Kitchen,300,749
+P016,Vitamin C Face Serum,Beauty,190,599
+P017,Matte Sunscreen SPF 50,Beauty,160,499
+P018,Keratin Hair Mask,Beauty,220,649
+P019,Beard Grooming Kit,Beauty,340,899
+P020,Hydrating Lip Balm,Beauty,80,249
